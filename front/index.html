@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Погода и Курсы</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://telegram.org/js/telegram-web-app.js?59"></script>
+</head>
+<body class="light-theme">
+  <div class="container">
+    <header class="header">
+      <h1>Погода и Курсы</h1>
+      <button id="themeToggle" class="theme-btn">🌙</button>
+    </header>
+
+    <section class="data-section">
+      <div class="weather-card card">
+        <h2>🌤️ Погода</h2>
+        <p id="weather-data">Загрузка...</p>
+      </div>
+
+      <div class="currency-card card">
+        <h2>💰 Курсы валют</h2>
+        <p id="currency-data">Загрузка...</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <button id="vibrateBtn" class="vibrate-btn">Вибрировать</button>
+    </footer>
+  </div>
+
+  <script src="https://unpkg.com/@twa-dev/sdk@latest/dist/index.global.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
