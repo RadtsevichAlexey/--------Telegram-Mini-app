@@ -5,32 +5,39 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Погода и Курсы</title>
   <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
   <script src="https://telegram.org/js/telegram-web-app.js?59"></script>
 </head>
 <body class="light-theme">
   <div class="container">
     <header class="header">
-      <h1>Погода и Курсы</h1>
+      <h1>🌤️ Погода и 💰 Курсы</h1>
       <button id="themeToggle" class="theme-btn">🌙</button>
     </header>
 
     <section class="data-section">
-      <div class="weather-card card">
-        <h2>🌤️ Погода</h2>
-        <p id="weather-data">Загрузка...</p>
+      <div class="card weather-card">
+        <h2 id="weatherLocation">Москва</h2>
+        <div class="weather-main">
+          <span id="weatherMainData">Загрузка...</span>
+          <span id="weatherEmoji">⏳</span>
+        </div>
+        <canvas id="weatherChart" width="400" height="150"></canvas>
       </div>
 
-      <div class="currency-card card">
-        <h2>💰 Курсы валют</h2>
-        <p id="currency-data">Загрузка...</p>
+      <div class="card currency-card">
+        <h2>Курс USD</h2>
+        <div id="currencyMainData">Загрузка...</div>
+        <canvas id="currencyChart" width="400" height="150"></canvas>
       </div>
     </section>
 
     <footer class="footer">
-      <button id="vibrateBtn" class="vibrate-btn">Вибрировать</button>
+      <button id="vibrateBtn" class="vibrate-btn pulse">Вибрировать</button>
     </footer>
   </div>
 
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <script src="https://unpkg.com/@twa-dev/sdk@latest/dist/index.global.min.js"></script>
   <script src="script.js"></script>
 </body>

@@ -8,5 +8,5 @@ app.use(express.static(path.join(__dirname, '../front')));
 
 app.listen(PORT, () => {
   console.log(`Telegram Mini App доступен по адресу: http://localhost:${PORT}`);
-  console.log(`Откройте в Telegram: https://t.me/your_bot_name/app`);
+  console.log(`Откройте в Telegram: https://t.me/@RadtsevichTestFirstBot/app`);
 });
